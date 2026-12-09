@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+*.log
+.claude/settings.local.json
+CLAUDE.local.md
+.codex-log/

@@ -1,0 +1,3 @@
+# Union Territory instructions
+
+Inherit ../AGENTS.md. Each child directory represents one region. Use its state.js for cultural data, index.html for the page shell, README.md for the matching six-section summary and review status. Read docs/CONTENT_GUIDE.md before changing facts, greeting, attire, art, quiz or language. Preserve catalog IDs, paths, palette and filenames; update assets/catalog.js only for changed navigation metadata. Do not copy the shared engine into a child directory. Never commit student names, unverified photos or unsupported language claims. Run node scripts/validate.mjs from the repository root and test the edited page in a browser.
