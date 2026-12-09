@@ -2,7 +2,7 @@
 (() => {
   "use strict";
   if (!state || state.name !== "Maharashtra") return;
-  const originalRender=render, originalDock=renderDock, originalSpeech=speakText, originalNarrate=narrate;
+  const originalRender=render, originalDock=renderDock;
   const langIndex=()=>lang==="hi"?1:lang==="regional"?2:0;
   const L=(value)=>Array.isArray(value)?value[langIndex()]:value;
   const T=(key)=>L(MH_TEXT[key]);
@@ -47,16 +47,17 @@
   }
   async function toggleMusic(){
     if(musicEnabled){stopMusic();return}
+    if(music){music.pause();musicOn=false;}
     const AudioCtx=window.AudioContext||window.webkitAudioContext;
     if(!AudioCtx){alert("Background music is unavailable in this browser.");return}
     try{
-      musicContext=new AudioCtx();musicGain=musicContext.createGain();musicGain.gain.value=audio?.045:.14;musicGain.connect(musicContext.destination);
+      musicContext=new AudioCtx();musicGain=musicContext.createGain();musicGain.gain.value=audio ? .045 : .14;musicGain.connect(musicContext.destination);
       await musicContext.resume();musicEnabled=true;scheduleMusic();musicTimer=setInterval(scheduleMusic,2720);
       renderDock();
     }catch(e){stopMusic();alert("Background music could not start.")}
   }
   function setMusicLevel(){
-    if(musicContext&&musicGain)musicGain.gain.setTargetAtTime(audio?.045:.14,musicContext.currentTime,.12);
+    if(musicContext&&musicGain)musicGain.gain.setTargetAtTime(audio ? .045 : .14,musicContext.currentTime,.12);
   }
   window.addEventListener("pagehide",stopMusic);
   document.addEventListener("visibilitychange",()=>{if(document.hidden)stopMusic()});
@@ -94,6 +95,9 @@
     if(hint)hint.textContent="Maharashtra has English, Hindi and Marathi narration scripts; playback requires a compatible device voice. Use Music in the dock for the original synthesized instrumental. Imported tracks remain optional.";
     const partial=Array.from(dialogCard.querySelectorAll(".hint")).find(p=>p.textContent.includes("Hindi changes"));
     if(partial)partial.textContent="This showcase has English, Hindi and Marathi slide text. Translations are draft and should be reviewed by a Marathi/Hindi-speaking teacher.";
+    for(const id of ["transField","transText","saveTrans","photoFile"]){const el=document.getElementById(id);if(el)el.hidden=true;}
+    const reset=document.getElementById("reset"), oldReset=reset.onclick;reset.onclick=()=>{stopMusic();oldReset()};
+    const localToggle=document.getElementById("musicToggle"), oldToggle=localToggle.onclick;localToggle.onclick=()=>{stopMusic();return oldToggle()};
   };
   function credits(){
     showDialog("Photo credits & audio",'<p>All photographs are selected from Wikimedia Commons. Photos are framed for display; the original files retain their own licences.</p>'+MH_MEDIA.map(p=>'<p><a href="'+esc(p.source)+'" target="_blank" rel="noopener noreferrer">'+esc(p.alt)+'</a> — '+esc(p.author)+' · <a href="'+esc(p.licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(p.license)+'</a></p>').join("")+'<p>Background: original synthesized percussion and flute-like melody, not a traditional recording. Narration: browser text-to-speech.</p>');
