@@ -1,0 +1,44 @@
+/* Maharashtra only. All other regions retain the shared styling. */
+#app .mh-screen {padding:clamp(16px,3vw,54px) clamp(18px,4vw,68px) 82px;gap:clamp(8px,1.5vh,18px);background:radial-gradient(ellipse at 85% 5%,#9b4325 0,transparent 45%),linear-gradient(135deg,#370f1b,#601f2c 72%,#3b101d);}
+.mh-screen .mh-top{display:flex;align-items:center;justify-content:space-between;color:#ffe5ad;font-size:clamp(12px,1.4vw,20px);letter-spacing:.05em;font-weight:700;gap:12px}
+.mh-screen .mh-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}.mh-screen .mh-head h1{font-size:clamp(34px,5.2vw,78px);color:#fff5de}
+.mh-screen .mh-head h2{font-size:clamp(20px,2.7vw,40px);color:#f3ba63;font-weight:600}
+.mh-screen .mh-body{flex:1;min-height:0;display:flex;flex-direction:column;gap:clamp(8px,1.3vh,15px)}
+.mh-screen .mh-hero{position:relative;display:grid;grid-template-columns:1.1fr 1fr;gap:16px;flex:1;min-height:0}
+.mh-screen .mh-hero-copy{display:flex;flex-direction:column;justify-content:center;gap:clamp(9px,1.7vh,20px)}
+.mh-screen .mh-greet{font-size:clamp(44px,8vw,120px);line-height:1.12;font-weight:850;color:#ffda83}
+.mh-screen .mh-roman{font-size:clamp(16px,2vw,30px);color:#ffedd1}
+.mh-screen .mh-lead{font-size:clamp(19px,2.5vw,37px);line-height:1.22;color:#fff5de}
+.mh-screen .mh-tags{display:flex;flex-wrap:wrap;gap:9px}.mh-screen .mh-chip{border:1px solid #f4c57599;border-radius:999px;background:#3d1421b0;padding:7px 13px;color:#ffedce;font-size:clamp(12px,1.45vw,20px)}
+.mh-screen .mh-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.2vw,18px);flex:1;min-height:0}
+.mh-screen .mh-card{min-height:0;display:flex;flex-direction:column;gap:6px;overflow:hidden;background:#39131b;border:1px solid #d9a95666;border-radius:14px;padding:8px}
+.mh-screen .mh-card h3{color:#ffe0a1;font-size:clamp(17px,2vw,30px);line-height:1.15}.mh-screen .mh-card p{font-size:clamp(12px,1.4vw,20px);line-height:1.25;color:#fff1d8}
+.mh-photo{display:flex;flex-direction:column;min-height:0;flex:1;position:relative;margin:0;overflow:hidden;border-radius:10px;background:repeating-linear-gradient(135deg,#431723 0 10px,#581f2b 10px 20px);border:1px solid #f2c77755}
+.mh-photo img{height:0;flex:1;min-height:0;width:100%;object-fit:cover;display:block}
+.mh-photo.mh-portrait img{object-fit:contain;background:#260e16}
+.mh-photo .mh-fallback{display:none;flex:1;align-items:center;justify-content:center;text-align:center;padding:12px;color:#ffe5ae;font-size:clamp(13px,1.5vw,21px)}
+.mh-photo.missing .mh-fallback{display:flex}.mh-photo.missing img{display:none}
+.mh-photo figcaption{flex:none;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px 7px;background:#200b12e8;color:#ffe5c4;font-size:clamp(9px,.9vw,13px)}
+.mh-photo figcaption a{color:#ffda93;text-decoration:underline}
+.mh-screen .mh-place{display:grid;grid-template-columns:1fr 2fr;gap:14px;flex:1;min-height:0}
+.mh-screen .mh-place-controls{display:flex;flex-direction:column;gap:10px;justify-content:center}
+.mh-screen .mh-place-controls button,.mh-screen .mh-action{padding:10px 14px;background:#3a1220;color:#ffedcf;border:1px solid #e3ae62;border-radius:10px;font-weight:700;font-size:clamp(14px,1.65vw,23px);text-align:left}
+.mh-screen .mh-place-controls button.active,.mh-screen .mh-action:hover{background:#f0b34d;color:#2c1013}
+.mh-screen .mh-place-detail{display:flex;flex-direction:column;min-height:0;gap:9px}
+.mh-screen .mh-place-detail p{font-size:clamp(15px,1.8vw,26px);line-height:1.25}
+.mh-screen .mh-pride{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 13px;border-left:4px solid #edb64d;background:#3a1220;font-size:clamp(13px,1.45vw,21px)}
+.mh-screen .mh-quiz{display:grid;grid-template-columns:1.2fr .8fr;flex:1;min-height:0;gap:15px}
+.mh-screen .mh-quiz-copy{display:flex;flex-direction:column;justify-content:center;gap:9px}
+.mh-screen .mh-quiz-copy h3{font-size:clamp(22px,3vw,43px);color:#fff2d7}
+.mh-screen .mh-option{padding:11px 13px;border-radius:12px;background:#fff0d4;color:#36111c;font-weight:750;text-align:left;font-size:clamp(16px,2vw,28px)}
+.mh-screen .mh-option.good{background:#b8e9b4;color:#113d21;box-shadow:0 0 22px #b8e9b45c}.mh-screen .mh-option.bad{background:#f3c5bf;color:#641a20}
+.mh-screen .mh-feedback{min-height:1.4em;color:#ffe1a0;font-size:clamp(14px,1.5vw,21px)}
+.mh-screen .mh-credits{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#ffebcf;font-size:clamp(14px,1.7vw,23px)}
+.mh-screen .mh-credits strong{display:block;color:#ffda83;font-size:clamp(19px,2.5vw,36px)}
+.mh-screen .mh-closing{font-size:clamp(17px,2vw,29px);color:#ffd58b;font-weight:800}
+.mh-screen .mh-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#ffdab0;font-size:clamp(10px,1vw,14px)}
+.mh-screen .mh-footer button{background:transparent;color:#ffdab0;text-decoration:underline;padding:4px}
+#dock #mh-music{white-space:nowrap}
+@media(max-width:800px){.mh-screen .mh-head{gap:6px}.mh-screen .mh-gallery{gap:6px}.mh-screen .mh-card{padding:5px}.mh-screen .mh-hero,.mh-screen .mh-quiz,.mh-screen .mh-place{gap:8px}.mh-screen .mh-photo figcaption{font-size:9px}.mh-screen .mh-footer{font-size:10px}}
+@media(max-height:620px){#app .mh-screen{padding-top:12px;padding-bottom:65px;gap:5px}.mh-screen .mh-head h1{font-size:clamp(27px,4.5vw,52px)}.mh-screen .mh-card p{font-size:13px}.mh-screen .mh-action,.mh-screen .mh-place-controls button{padding:7px 9px}.mh-screen .mh-greet{font-size:clamp(35px,6.5vw,76px)}.mh-screen .mh-option{padding:7px 10px}}
+@media(prefers-reduced-motion:reduce){#app .mh-screen,#app .mh-photo{animation:none;transition:none}}
