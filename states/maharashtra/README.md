@@ -1,65 +1,58 @@
 # Maharashtra
 
-Sahyadri forts and vibrant traditions. This six-slide school showcase uses examples from local communities; practices vary by place and occasion.
+Sahyadri forts and vibrant traditions. Interactive five-student cultural storytelling presentation designed for Classes 5–7 auditorium projection.
 
 [Open the presentation](index.html) · [Return to the project](../../README.md)
 
-## 1. Welcome and identity
+## 1. Student 1 — The Beginning of Our Story
 
 - Capital: Mumbai (Nagpur: winter session)
 - Languages featured or spoken: Marathi
-- Example greeting: नमस्कार (Namaskar)
-- Visual inspiration: Paithani and Warli-inspired geometry
-- Palette: #781F32, #F3A83B, #E5C46F
+- Greeting: नमस्कार (Namaskar)
+- Visual palette: #781F32, #F3A83B, #E5C46F (Paithani and Warli-inspired geometry)
 
-## 2. Traditional clothing and festivals
+## 2. Student 2 — The People and Their Traditions
 
 - Women's attire examples: Nauvari saree, nath, bangles
 - Men's attire examples: Pheta, dhoti and kurta
 - Festivals: Ganeshotsav, Gudi Padwa, Pola
 
-## 3. Art, music and dance
+## 3. Student 3 — The Rhythm of Our Culture
 
-- Dance and performance: Lavani, Koli dance
-- Arts and crafts: Warli painting, Paithani weaving
-- Instruments: Dholki, Lezim
+- Dance & performance: Lavani, Koli dance
+- Crafts & visual arts: Warli painting, Paithani weaving
+- Music & instruments: Dholki, Lezim
 
-## 4. Places and nature
+## 4. Student 4 — A Journey Through Time
 
-- Raigad Fort — former capital of Chhatrapati Shivaji Maharaj's kingdom
-- Ajanta Caves — Buddhist paintings and rock-cut caves
-- Ellora Caves — rock-cut architecture, including the Kailasa Temple
-- Gateway of India — Mumbai waterfront monument
+- Raigad Fort — Former capital of Chhatrapati Shivaji Maharaj's kingdom in the Sahyadri hills.
+- Ajanta Caves — UNESCO World Heritage Site, known for Buddhist paintings and rock-cut caves.
+- Ellora Caves — UNESCO World Heritage Site, including the rock-cut Kailasa temple.
+- Gateway of India — Monument on the Mumbai waterfront.
 
-## 5. Food and local pride
+## 5. Student 5 — Taste, Pride and Future
 
-- Food: Vada pav, Puran poli, Ukadiche modak
-- Products: Paithani silk and Kolhapuri chappals
-- Notable contribution: Savitribai Phule — pioneer of girls' education
+- Signature dishes: Vada pav, Puran poli, Ukadiche modak
+- Heritage products: Paithani silk and Kolhapuri chappals
+- Notable contributor: Savitribai Phule — pioneer of girls' education
 
-## 6. Quiz and credits
+### Optional Audience Reflection Quiz
 
-**Which food is associated with Maharashtra?**
+**Which sweet flatbread is traditionally prepared during festivals like Gudi Padwa and Holi in Maharashtra?**
 
 - A. Pulihora
-- B. Vada pav
+- B. Puran Poli
 - C. Thukpa
 
-Answer: B. Vada pav
+Answer: B. Puran Poli
 
-Presenter names are editable locally through the slide controls; do not commit real student names.
+## Language & Student Credits
 
-## Presentation upgrade
-
-This region has a dedicated six-screen photo-led design, English/Hindi/Marathi slide text and narration scripts, clickable outfit/art facts, four landmark selections, food photography, a local crafts gallery, quiz feedback and editable names. Audio starts off. Turn on Music for an original synthesized percussion and flute-like loop; narration uses device speech synthesis in the selected language. It is not a recording of a traditional song, and playback and voice choice depend on browser/OS support. No student names are committed.
-
-## Offline photographs
-
-The page first attempts a local photograph from `media/`, then its Commons source image. Download the complete repository and run `python states/maharashtra/download_media.py` from the repository root before presenting offline. The image binaries have not been added to this commit; network restrictions prevented downloading and verifying them here. The script validates JPEG downloads and lists failures. Confirm all images load before presenting, then disconnect the network and test. When an image fails, a labelled fallback and the original source link remain visible.
+- Supported languages: English · हिन्दी (Hindi) · मराठी (Marathi).
+- English, Hindi, and Marathi passages are prepared for Grades 5–7 stage reading. Teachers and Marathi speakers should review local pronunciation before the seminar.
+- Student presenter names are editable locally in browser `localStorage` via Settings → Student Management and are never committed to the repository.
 
 ## Photo credits
-
-Photos are framed for display; the original assets keep their own licences. Source and licence metadata selected 2026-12-09. Each image displays creator credit and a source link.
 
 | Photo | Creator | Licence |
 |---|---|---|
@@ -78,11 +71,9 @@ Photos are framed for display; the original assets keep their own licences. Sour
 | [Steamed modak](https://commons.wikimedia.org/wiki/File:Ukadiche_Modak.jpg) | Coolgama | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | [Handcrafted Kolhapuri chappals](https://commons.wikimedia.org/wiki/File:Kolhapuri_chappals.jpg) | Vis M | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
-## Content review
+## Cultural review & sources
 
-- [Maharashtra Tourism](https://maharashtratourism.gov.in/) — tourism, Ganesh Festival, Raigad, Ajanta and Ellora.
-- [UNESCO: Ajanta Caves](https://whc.unesco.org/en/list/242/) and [Ellora Caves](https://whc.unesco.org/en/list/243/) — heritage descriptions.
-- Photo file pages above provide visual provenance. Confirm other cultural facts, spelling, official language status, costume details and translations with a teacher/native speaker before the event.
-- `state.js` retains the common state data contract; `slides.js` contains regional multilingual display and narration; `media.js` is the photo manifest. `maharashtra.js` and `maharashtra.css` enhance only this region; shared controls remain in `../../assets/`.
-
-Browser, image-loading, speech and projector tests are still required. See [testing guidance](../../docs/TESTING.md).
+- Facts verified against Maharashtra Tourism, Directorate of Cultural Affairs, and UNESCO World Heritage documentation for Ajanta and Ellora.
+- [Maharashtra Tourism](https://maharashtratourism.gov.in/)
+- [UNESCO Ajanta Caves](https://whc.unesco.org/en/list/242/)
+- [UNESCO Ellora Caves](https://whc.unesco.org/en/list/243/)

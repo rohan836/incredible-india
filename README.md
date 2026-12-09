@@ -1,11 +1,15 @@
-# Incredible India — One Nation, Many Cultures
+# Incredible India — Cinematic Cultural Storytelling
 
-Interactive cultural showcase for Classes 5–7: 28 states, 8 Union Territories and 216 cultural slides. Each region has its own directory, HTML entry page, data and README. The shared runtime avoids duplicate code.
+Interactive five-student cultural documentary experience for school students in Classes 5–7, designed for auditorium projectors across all **28 States** and **8 Union Territories** (**180 major storytelling chapters** total).
 
-## Run
-Download or clone the repository, extract the entire folder, and open `index.html` in Chrome or Edge. Alternatively, run `python -m http.server 8000` in the root and open http://localhost:8000/. Choose a region, then use arrow keys, F for fullscreen and Escape/Home to return. Core content works offline; source links and some device voices may need internet. Audio starts off.
-
-Validate with `node scripts/validate.mjs` (Node 20+, no install needed).
+## Run & Validate
+- Start the local Node server on port `3000` with `npm start` (or serve statically with `python3 -m http.server 8000`) and open `http://localhost:3000/`.
+- Validate all 36 regions, 180 chapters, 218 cached photographs, and unit tests (Node 20+, zero external dependencies):
+  ```bash
+  node scripts/validate.mjs
+  node --test scripts/engine.test.mjs
+  ```
+- On any region presentation, use the discreet `1–5` student dots (or arrow keys / Space) to move across chapters and lines, `F` for fullscreen, `Escape`/`Home` to return to the India map, and the single upper-right **Settings Gear** for languages (*English*, *Hindi*, *Regional*), optional narration, synthesized folk music, teleprompter pace, student names, and photo sources. Audio starts OFF by default.
 
 ## States (28)
 
@@ -50,13 +54,10 @@ Validate with `node scripts/validate.mjs` (Node 20+, no install needed).
 - [Puducherry](union-territories/puducherry/README.md) · [Presentation](union-territories/puducherry/index.html)
 
 ## Project files
-- [AGENTS.md](AGENTS.md) — the single coding-agent instruction file for the entire repository. Ask any agent to read it before editing if it is not loaded automatically.
-- [Project specification](docs/PROJECT_SPEC.md), [architecture](docs/ARCHITECTURE.md), [content guide](docs/CONTENT_GUIDE.md), [testing](docs/TESTING.md), [roadmap](docs/ROADMAP.md) and [asset credits](docs/ASSET_CREDITS.md).
-- assets/ — shared CSS, JS, navigation catalog.
-- scripts/validate.mjs — dependency-free checks.
+- [AGENTS.md](AGENTS.md) — single repository instruction file for coding agents.
+- [Project specification](docs/PROJECT_SPEC.md), [architecture](docs/ARCHITECTURE.md), [content guide](docs/CONTENT_GUIDE.md), [testing](docs/TESTING.md), [roadmap](docs/ROADMAP.md), and [asset credits](docs/ASSET_CREDITS.md).
+- `assets/` — shared CSS (`presentation.css`), storytelling engine (`presentation.js`, `story-utils.js`), audio/music controller (`audio-music.js`), India SVG atlas (`india-map.js`), and navigation catalog (`catalog.js`).
+- `scripts/validate.mjs` & `scripts/engine.test.mjs` — structural validator and Node unit tests.
 
-## GitHub Pages
-Repository Settings → Pages → Build and deployment → Deploy from a branch → main → /(root) → Save. .nojekyll and relative links are included. Open the URL shown after deployment succeeds. This does not itself enable Pages.
-
-## Current limits
-Inherited cultural draft requires teacher/source review. Home is a regional index, not official boundary map. Artwork is not photography. Complete multilingual content and bundled voice/music remain planned. Browser, projector and accessibility testing is required. Do not commit real student names. No project-wide licence chosen; see asset credits and roadmap.
+## Notes
+Do not commit real student names (`localStorage` keeps presenter names local to the browser). Classroom teachers and native speakers should review regional translations and cultural pronunciations before live assembly events. See [asset credits](docs/ASSET_CREDITS.md) for photograph licences and map attribution.

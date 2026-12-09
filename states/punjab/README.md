@@ -1,55 +1,69 @@
 # Punjab
 
-Land of five rivers. This six-slide school showcase uses examples from local communities; practices vary by place and occasion.
+Land of five rivers. Interactive five-student cultural storytelling presentation designed for Classes 5–7 auditorium projection.
 
 [Open the presentation](index.html) · [Return to the project](../../README.md)
 
-## 1. Welcome and identity
+## 1. Student 1 — The Beginning of Our Story
 
 - Capital: Chandigarh
 - Languages featured or spoken: Punjabi
-- Example greeting: ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ (Sat Sri Akal)
-- Visual inspiration: Phulkari stitched diamonds
-- Palette: #244B76, #F5C54A, #D96A3E
+- Greeting: ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ (Sat Sri Akal)
+- Visual palette: #244B76, #F5C54A, #D96A3E (Phulkari stitched diamonds)
 
-## 2. Traditional clothing and festivals
+## 2. Student 2 — The People and Their Traditions
 
 - Women's attire examples: Phulkari dupatta, Patiala salwar, jutti
 - Men's attire examples: Kurta-pajama, turban, jutti
 - Festivals: Baisakhi, Lohri, Gurpurab
 
-## 3. Art, music and dance
+## 3. Student 3 — The Rhythm of Our Culture
 
-- Dance and performance: Bhangra, Giddha
-- Arts and crafts: Phulkari embroidery, Jutti craft
-- Instruments: Dhol, Tumbi
+- Dance & performance: Bhangra, Giddha
+- Crafts & visual arts: Phulkari embroidery, Jutti craft
+- Music & instruments: Dhol, Tumbi
 
-## 4. Places and nature
+## 4. Student 4 — A Journey Through Time
 
 - Golden Temple — Sikh shrine in Amritsar
 - Jallianwala Bagh — Freedom movement memorial
 - Anandpur Sahib — Historic Sikh city
 
-## 5. Food and local pride
+## 5. Student 5 — Taste, Pride and Future
 
-- Food: Makki di roti, Sarson da saag, Lassi
-- Products: Phulkari embroidery
-- Notable contribution: Bhagat Singh — freedom fighter
+- Signature dishes: Makki di roti, Sarson da saag, Lassi
+- Heritage products: Phulkari embroidery
+- Notable contributor: Bhagat Singh — freedom fighter
 
-## 6. Quiz and credits
+### Optional Audience Reflection Quiz
 
-**Which food is associated with Punjab?**
+**What does the traditional embroidery name "Phulkari" literally mean in Punjabi?**
 
-- A. Pulihora
-- B. Makki di roti
-- C. Thukpa
+- A. Flower work
+- B. River boat
+- C. Stone carving
 
-Answer: B. Makki di roti
+Answer: A. Flower work
 
-Presenter names are editable locally through the slide controls; do not commit real student names.
+## Language & Student Credits
 
-## Content review
+- Supported languages: English · हिन्दी (Hindi) · ਪੰਜਾਬੀ (Punjabi).
+- English, Hindi, and Punjabi (Gurmukhi script) passages are included for stage reading. Punjabi teachers should review spoken Gurmukhi cadence before presentation.
+- Student presenter names are editable locally in browser `localStorage` via Settings → Student Management and are never committed to the repository.
 
-Status: inherited draft; individual facts, official-language status, pronunciation and local representation require teacher/source review. The artwork is decorative, not documentary photography. Record verified sources and asset licences here or in a linked local sources file. Start with the [National Portal of India](https://www.india.gov.in/explore-india), [Incredible India](https://www.incredibleindia.gov.in/en) and relevant state sources. For image research use [Wikimedia Commons](https://commons.wikimedia.org/); check individual licences.
+## Photo credits
 
-Edit `state.js` to change slides and update this README to match. See [content guidance](../../docs/CONTENT_GUIDE.md).
+| Photo | Creator | Licence |
+|---|---|---|
+| [Golden mustard fields across the fertile plains of Punjab](https://commons.wikimedia.org/wiki/File:Mustard%20field%20near%20Chandigarh.jpg) | UnpetitproleX | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Radiant hand-stitched Phulkari floral embroidery on a dupatta](https://commons.wikimedia.org/wiki/File:Embroidery%20on%20a%20shawl%20from%20Punjab%2005.jpg) | Kritzolina | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Energetic Bhangra folk dance accompanied by dhol rhythm](https://commons.wikimedia.org/wiki/File:Bhangra-dance.jpg) | Jaipuneetsingh | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Golden Temple reflecting in the serene Amrit Sarovar at Amritsar](https://commons.wikimedia.org/wiki/File:Hamandir%20Sahib%20(Golden%20Temple).jpg) | This picture has been taken by Oleg Yunakov. Contact e-mail: yunakovgmail.com... | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| [Historic memorial garden of Jallianwala Bagh in Amritsar](https://commons.wikimedia.org/wiki/File:Jallianwala%20Bagh%2C%20Amritsar%2001.jpg) | Bernard Gagnon | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Traditional Sarson da Saag and Makki di Roti with churned butter](https://commons.wikimedia.org/wiki/File:Saagroti.jpg) | w:en:User:Lokantha | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+
+## Cultural review & sources
+
+- Facts curated from Punjab Tourism, Official Government Portal, and Virasat-e-Khalsa / Golden Temple heritage references.
+- [Punjab Tourism](https://punjabtourism.punjab.gov.in/)
+- [Official Portal of Punjab](https://punjab.gov.in/)

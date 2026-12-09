@@ -1,55 +1,70 @@
 # Gujarat
 
-Colour, craft and the salt desert. This six-slide school showcase uses examples from local communities; practices vary by place and occasion.
+Colour, craft and the salt desert. Interactive five-student cultural storytelling presentation designed for Classes 5–7 auditorium projection.
 
 [Open the presentation](index.html) · [Return to the project](../../README.md)
 
-## 1. Welcome and identity
+## 1. Student 1 — The Beginning of Our Story
 
 - Capital: Gandhinagar
 - Languages featured or spoken: Gujarati
-- Example greeting: કેમ છો? (Kem cho?)
-- Visual inspiration: Bandhani and mirror diamonds
-- Palette: #A82C40, #18A6A0, #E5B950
+- Greeting: કેમ છો? (Kem cho?)
+- Visual palette: #A82C40, #18A6A0, #E5B950 (Bandhani and mirror diamonds)
 
-## 2. Traditional clothing and festivals
+## 2. Student 2 — The People and Their Traditions
 
 - Women's attire examples: Chaniya choli with odhni
 - Men's attire examples: Kediyu and dhoti
 - Festivals: Navratri, Uttarayan, Rann Utsav
 
-## 3. Art, music and dance
+## 3. Student 3 — The Rhythm of Our Culture
 
-- Dance and performance: Garba, Dandiya Raas
-- Arts and crafts: Bandhani, Patola, Lippan art
-- Instruments: Dhol, Shehnai
+- Dance & performance: Garba, Dandiya Raas
+- Crafts & visual arts: Bandhani, Patola, Lippan art
+- Music & instruments: Dhol, Shehnai
 
-## 4. Places and nature
+## 4. Student 4 — A Journey Through Time
 
 - Rann of Kutch — White salt desert
 - Gir National Park — Asiatic lion habitat
 - Rani ki Vav — Historic stepwell
 
-## 5. Food and local pride
+## 5. Student 5 — Taste, Pride and Future
 
-- Food: Dhokla, Undhiyu, Thepla
-- Products: Patola silk
-- Notable contribution: Mahatma Gandhi — leader of the freedom movement
+- Signature dishes: Dhokla, Undhiyu, Thepla
+- Heritage products: Patola silk
+- Notable contributor: Mahatma Gandhi — leader of the freedom movement
 
-## 6. Quiz and credits
+### Optional Audience Reflection Quiz
 
-**Which of these places is in Gujarat?**
+**Which UNESCO-listed natural salt desert transforms into a glowing cultural festival ground during Rann Utsav?**
 
 - A. Rann of Kutch
-- B. Tirumala temple
-- C. Tawang Monastery
+- B. Sundarbans
+- C. Thar Oasis
 
 Answer: A. Rann of Kutch
 
-Presenter names are editable locally through the slide controls; do not commit real student names.
+## Language & Student Credits
 
-## Content review
+- Supported languages: English · हिन्दी (Hindi) · ગુજરાતી (Gujarati).
+- English, Hindi, and Gujarati texts are prepared for student stage presentation. Teachers and Gujarati speakers should review pronunciation before stage rehearsal.
+- Student presenter names are editable locally in browser `localStorage` via Settings → Student Management and are never committed to the repository.
 
-Status: inherited draft; individual facts, official-language status, pronunciation and local representation require teacher/source review. The artwork is decorative, not documentary photography. Record verified sources and asset licences here or in a linked local sources file. Start with the [National Portal of India](https://www.india.gov.in/explore-india), [Incredible India](https://www.incredibleindia.gov.in/en) and relevant state sources. For image research use [Wikimedia Commons](https://commons.wikimedia.org/); check individual licences.
+## Photo credits
 
-Edit `state.js` to change slides and update this README to match. See [content guidance](../../docs/CONTENT_GUIDE.md).
+| Photo | Creator | Licence |
+|---|---|---|
+| [Vast white salt desert of the Rann of Kutch under golden sky](https://commons.wikimedia.org/wiki/File:Rann%20of%20Kutch%20-%20White%20Desert.jpg) | Superfast1111 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| [Vibrant tie-dye Bandhani textile and embroidered Chaniya Choli](https://commons.wikimedia.org/wiki/File:Bandhej.JPG) | Tusharkalra Tushar | [Public domain](https://commons.wikimedia.org/) |
+| [Swirling colourful circle of Garba dancers during Navratri](https://commons.wikimedia.org/wiki/File:Garba%20Navratri%2002.jpg) | PARMAR BHARGAV SURESHBHAI | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Double-ikat Patan Patola silk weaving craft](https://commons.wikimedia.org/wiki/File:'Patola'%20(ritual%20heirloom%20cloth)%20from%20Gujarat%2C%20India%2C%20late%2018th%20or%20early%2019th%20century.jpg) | Unknown authorUnknown author | [Public domain](https://commons.wikimedia.org/) |
+| [Intricately sculpted subterranean stepwell Rani ki Vav at Patan](https://commons.wikimedia.org/wiki/File:Rani%20ki%20vav%20-%20Patan%20-%20Gujarat%20-%20Wall%20Decorations.jpg) | Snehrashmi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Asiatic lion in the dry deciduous forest of Gir](https://commons.wikimedia.org/wiki/File:Portrait%20of%20an%20Asiatic%20lion%20at%20Gir%20National%20Park%2002.jpg) | Rohit Sharma | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Steamed golden Khaman Dhokla garnished with mustard seeds and coriander](https://commons.wikimedia.org/wiki/File:KHAMAN%20DHOKLA-HOMEMADE%2CCHANDRAPURA-JHARKHAND-2020002.jpg) | Namrata Osta | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+
+## Cultural review & sources
+
+- Facts curated from Gujarat Tourism, UNESCO World Heritage listings for Rani ki Vav and Dholavira/Champaner-Pavagadh, and Official State Portal.
+- [Gujarat Tourism](https://www.gujarattourism.com/)
+- [UNESCO Rani ki Vav](https://whc.unesco.org/en/list/922/)

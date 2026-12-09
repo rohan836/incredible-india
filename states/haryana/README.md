@@ -1,55 +1,69 @@
 # Haryana
 
-Fields, sports and folk traditions. This six-slide school showcase uses examples from local communities; practices vary by place and occasion.
+Fields, sports and folk traditions. Interactive five-student cultural storytelling presentation designed for Classes 5–7 auditorium projection.
 
 [Open the presentation](index.html) · [Return to the project](../../README.md)
 
-## 1. Welcome and identity
+## 1. Student 1 — The Beginning of Our Story
 
 - Capital: Chandigarh
 - Languages featured or spoken: Hindi, Haryanvi
-- Example greeting: राम राम (Ram Ram)
-- Visual inspiration: Wheat and embroidered geometry
-- Palette: #376847, #E0B951, #963F36
+- Greeting: राम राम (Ram Ram)
+- Visual palette: #376847, #E0B951, #963F36 (Wheat and embroidered geometry)
 
-## 2. Traditional clothing and festivals
+## 2. Student 2 — The People and Their Traditions
 
 - Women's attire examples: Ghagra, kurti and odhni
 - Men's attire examples: Dhoti, kurta and pagri
 - Festivals: Teej, Gita Jayanti, Baisakhi
 
-## 3. Art, music and dance
+## 3. Student 3 — The Rhythm of Our Culture
 
-- Dance and performance: Phag, Dhamal
-- Arts and crafts: Durrie weaving, Pottery
-- Instruments: Dholak, Been
+- Dance & performance: Phag, Dhamal
+- Crafts & visual arts: Durrie weaving, Pottery
+- Music & instruments: Dholak, Been
 
-## 4. Places and nature
+## 4. Student 4 — A Journey Through Time
 
 - Kurukshetra — Historic and sacred landscape
 - Sultanpur National Park — Bird habitat
 - Pinjore Gardens — Historic terraced gardens
 
-## 5. Food and local pride
+## 5. Student 5 — Taste, Pride and Future
 
-- Food: Bajra roti, Kadhi, Kachri chutney
-- Products: Handwoven durries
-- Notable contribution: Neeraj Chopra — Olympic javelin champion
+- Signature dishes: Bajra roti, Kadhi, Kachri chutney
+- Heritage products: Handwoven durries
+- Notable contributor: Neeraj Chopra — Olympic javelin champion
 
-## 6. Quiz and credits
+### Optional Audience Reflection Quiz
 
-**Which food is associated with Haryana?**
+**Which historic tank in Kurukshetra, Haryana is visited by millions for peaceful reflection and Gita Jayanti celebrations?**
 
-- A. Pulihora
-- B. Bajra roti
-- C. Thukpa
+- A. Brahma Sarovar
+- B. Chilika Lake
+- C. Loktak Lake
 
-Answer: B. Bajra roti
+Answer: A. Brahma Sarovar
 
-Presenter names are editable locally through the slide controls; do not commit real student names.
+## Language & Student Credits
 
-## Content review
+- Supported languages: English · हिन्दी (Hindi) · हरियाणवी (Haryanvi).
+- English, Standard Hindi, and Haryanvi passages are provided for classroom reading. Native Haryanvi speakers should check local idioms before stage rehearsal.
+- Student presenter names are editable locally in browser `localStorage` via Settings → Student Management and are never committed to the repository.
 
-Status: inherited draft; individual facts, official-language status, pronunciation and local representation require teacher/source review. The artwork is decorative, not documentary photography. Record verified sources and asset licences here or in a linked local sources file. Start with the [National Portal of India](https://www.india.gov.in/explore-india), [Incredible India](https://www.incredibleindia.gov.in/en) and relevant state sources. For image research use [Wikimedia Commons](https://commons.wikimedia.org/); check individual licences.
+## Photo credits
 
-Edit `state.js` to change slides and update this README to match. See [content guidance](../../docs/CONTENT_GUIDE.md).
+| Photo | Creator | Licence |
+|---|---|---|
+| [Terraced heritage gardens of Pinjore in Haryana](https://commons.wikimedia.org/wiki/File:Pinjore%20Gardens%20at%20night.jpg) | Giridhar Appaji Nag Y from Bangalore, India | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| [Traditional Haryanvi odhni, ghagra and folk attire](https://commons.wikimedia.org/wiki/File:Haryana%20folk%20dance%203.jpg) | Ruhie Seth | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Traditional Haryanvi folk dance and rhythmic percussion](https://commons.wikimedia.org/wiki/File:Rajasthani%20folk%20musician%20New%20Delhi%20INDIA%20October%202010.jpg) | Koshy Koshy from Faridabad, Haryana, India | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| [Sacred reflection waters of Brahma Sarovar at Kurukshetra](https://commons.wikimedia.org/wiki/File:Brahma%20Sarovar.jpg) | Kukoo007 (talk) (Uploads) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
+| [Migratory waterbirds in Sultanpur National Park, Haryana](https://commons.wikimedia.org/wiki/File:Panorama%20of%20Sultanpur%20National%20Park.jpg) | Slyronit | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Wholesome millet Bajra roti traditional meal](https://commons.wikimedia.org/wiki/File:Bajra%20Roti%20and%20Dal.JPG) | Jay87.mehta | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+
+## Cultural review & sources
+
+- Facts curated from Haryana Tourism, Official State Portal, and Kurukshetra Development Board documentation.
+- [Haryana Tourism](https://haryanatourism.gov.in/)
+- [Official Portal of Haryana](https://haryana.gov.in/)

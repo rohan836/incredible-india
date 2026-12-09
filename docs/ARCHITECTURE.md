@@ -1,12 +1,10 @@
 # Architecture
 
-Static HTML/CSS/JavaScript with no production dependencies. This deliberately avoids a framework migration during setup.
+Static HTML5, CSS3, and modular Vanilla JavaScript with zero production build dependencies so every region works cleanly on GitHub Pages subpaths, Express/Node dev servers, or extracted offline folders.
 
-- index.html loads assets/catalog.js and shared engine; region tabs and search link to a child index.html.
-- Each child HTML loads state.js and ../../assets/presentation.js and presentation.css. Classic scripts work from file:// without fetch or a build server. State script declares const DATA with exactly one object; catalog DATA has navigation fields only.
-- Shared engine owns six layouts, controls, theme, facts, quiz, narration, settings and local preferences. State entry starts at slide 1. Home cancels narration and returns to root. Fullscreen may need to be re-entered across page navigation.
-- IDs 0–35 are stable. Use lowercase kebab-case paths. Catalog fields: id, name, ut, region, colors, path. Content fields: id, name, ut, region, capital, languages, greeting, roman, tagline, colors (three six-digit hex values without #), motif, women, men, festivals, dance, craft, music, places (name/description pairs), food, product, person, quiz (question, options, correct zero-based index).
-- Names, user-selected images, reviewed local translation overrides and motion preferences use browser localStorage where supported. file:// behavior may vary; use localhost for consistent same-origin storage.
-- No backend, keys or external packages. Optional source links and device voices can need network. Local music can be selected in settings.
-- Future assets live inside each region or assets/ for shared files; record author, licence, URL and attribution in ASSET_CREDITS.md.
-- A future PWA must be tested under repository base path; do not require service workers for opening extracted files.
+- `index.html` loads `assets/catalog.js`, `assets/india-map.js`, `assets/story-utils.js`, `assets/audio-music.js`, `assets/presentation.css`, and `assets/presentation.js`, rendering the interactive India SVG map, preview bar, State/UT toggle, and search directory.
+- Each region (`states/<slug>/index.html` or `union-territories/<slug>/index.html`) loads script-matched Google Fonts (with system fallbacks), `../../assets/india-map.js`, `../../assets/story-utils.js`, `../../assets/audio-music.js`, `./media.js`, `./state.js`, and `../../assets/presentation.js`.
+- `assets/story-utils.js` exports pure helpers (`computeStageScale`, `splitSentences`, `pickLocalized`, `buildChapterTimeline`, `clampIndex`, `computeNextStep`, `computeDuckGain`) testable under Node (`scripts/engine.test.mjs`) as well as classic `<script>` browser tags.
+- `assets/audio-music.js` handles Web Speech API narration (with gender-aware pitch/voice matching and auto-cancel on slide/language/home navigation) and an optional offline-capable Web Audio API regional folk music synthesizer with auto-ducking during speech. Both start OFF by default.
+- Each regional `media.js` defines `window.REGION_MEDIA` pointing to cached `media/*.jpg` assets (with verified Wikimedia Commons `remote` URLs, creator, licence, and source metadata). Each `state.js` exports a single `DATA` record containing regional facts, localized labels, quiz data, and 5 `chapters` (`scenes`, `poem`, `callouts`, `handover`).
+- Student presenter names, narration/music preferences, teleprompter pace/text size, and motion settings persist locally in browser `localStorage` (`indiaStoryPrefs_v2`) and are never committed to the repository.

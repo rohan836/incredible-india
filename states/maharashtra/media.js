@@ -155,3 +155,4 @@ const MH_MEDIA = [
     "local": "media/chappal.jpg"
   }
 ];
+if (typeof window !== 'undefined') window.REGION_MEDIA = MH_MEDIA;

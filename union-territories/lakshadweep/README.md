@@ -1,44 +1,43 @@
 # Lakshadweep
 
-Coral islands and ocean life. This six-slide school showcase uses examples from local communities; practices vary by place and occasion.
+Coral islands and ocean life. Interactive five-student cultural storytelling presentation designed for Classes 5–7 auditorium projection.
 
 [Open the presentation](index.html) · [Return to the project](../../README.md)
 
-## 1. Welcome and identity
+## 1. Student 1 — The Beginning of Our Story
 
 - Capital: Kavaratti
 - Languages featured or spoken: Malayalam, Mahl, English
-- Example greeting: നമസ്കാരം (Namaskaram)
-- Visual inspiration: Coral and waves
-- Palette: #176D81, #95D8D3, #E9C275
+- Greeting: നമസ്കാരം (Namaskaram)
+- Visual palette: #176D81, #95D8D3, #E9C275 (Coral and waves)
 
-## 2. Traditional clothing and festivals
+## 2. Student 2 — The People and Their Traditions
 
 - Women's attire examples: Regional island saree or dress
 - Men's attire examples: Mundu and shirt
 - Festivals: Eid, Milad, Community celebrations
 
-## 3. Art, music and dance
+## 3. Student 3 — The Rhythm of Our Culture
 
-- Dance and performance: Lava dance (Minicoy), Kolkali
-- Arts and crafts: Coir work, Boat-building traditions
-- Instruments: Duff drum
+- Dance & performance: Lava dance (Minicoy), Kolkali
+- Crafts & visual arts: Coir work, Boat-building traditions
+- Music & instruments: Duff drum
 
-## 4. Places and nature
+## 4. Student 4 — A Journey Through Time
 
 - Kavaratti — Lagoon and marine life
 - Agatti — Coral island
 - Minicoy — Island lighthouse and lagoon
 
-## 5. Food and local pride
+## 5. Student 5 — Taste, Pride and Future
 
-- Food: Tuna curry, Coconut rice, Mas huni-style dishes
-- Products: Coir products
-- Notable contribution: Island boat builders — preserve maritime skills
+- Signature dishes: Tuna curry, Coconut rice, Mas huni-style dishes
+- Heritage products: Coir products
+- Notable contributor: Island boat builders — preserve maritime skills
 
-## 6. Quiz and credits
+### Optional Audience Reflection Quiz
 
-**Which food is associated with Lakshadweep?**
+**Which nutritious ocean dish simmered with fresh island skipjack tuna, grated coconut, curry leaves, and spices is associated with Lakshadweep?**
 
 - A. Pulihora
 - B. Tuna curry
@@ -46,10 +45,24 @@ Coral islands and ocean life. This six-slide school showcase uses examples from 
 
 Answer: B. Tuna curry
 
-Presenter names are editable locally through the slide controls; do not commit real student names.
+## Language & Student Credits
 
-## Content review
+- Supported languages: English · हिन्दी (Hindi) · മലയാളം / द्वीपीय धारा (Malayalam).
+- English, Hindi, and Malayalam passages support classroom reading, honouring Minicoy’s distinct Mahl heritage. Teachers should confirm regional pronunciation.
+- Student presenter names are editable locally in browser `localStorage` via Settings → Student Management and are never committed to the repository.
 
-Status: inherited draft; individual facts, official-language status, pronunciation and local representation require teacher/source review. The artwork is decorative, not documentary photography. Record verified sources and asset licences here or in a linked local sources file. Start with the [National Portal of India](https://www.india.gov.in/explore-india), [Incredible India](https://www.incredibleindia.gov.in/en) and relevant state sources. For image research use [Wikimedia Commons](https://commons.wikimedia.org/); check individual licences.
+## Photo credits
 
-Edit `state.js` to change slides and update this README to match. See [content guidance](../../docs/CONTENT_GUIDE.md).
+| Photo | Creator | Licence |
+|---|---|---|
+| [Crystal-clear turquoise coral lagoon surrounding Lakshadweep atolls](https://commons.wikimedia.org/wiki/File:Lakshadweep%20Islands%20-%20NASA%20Earth%20Observatory.jpg) | NASA's Earth Observatory | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| [Island seafaring heritage and vibrant Minicoy coastal attire](https://commons.wikimedia.org/wiki/File:Minicoy%20Island%2C%20Lakshadweep.jpg) | Anand.himani18 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Rhythmic island Lava and Kolkali drum dances of Lakshadweep](https://commons.wikimedia.org/wiki/File:Fishermen%20at%20Kavarathi%2C%20Lakshadweep%2C%20India%20(edit).jpg) | Original: Shafeeq Thamarassery Derivative work: UnpetitproleX | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [White coral sands and palm silhouettes of Bangaram Atoll](https://commons.wikimedia.org/wiki/File:Sea%20off%20Bangaram%20island%2C%20Lakshadweep.jpg) | https://www.flickr.com/photos/binux/ | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| [Fresh coconut-milk fish curry and traditional island rice dishes](https://commons.wikimedia.org/wiki/File:Coconut%20Fish%20curry.jpg) | Asif Saleh | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+
+## Cultural review & sources
+
+- Facts curated from Lakshadweep Administration Tourism Portal and Coral Atoll Marine Conservation references.
+- [Lakshadweep Administration](https://lakshadweep.gov.in/)
+- [Lakshadweep Tourism](https://www.lakshadweeptourism.com/)

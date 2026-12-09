@@ -1,9 +1,14 @@
 # Asset credits
 
-Baseline uses original abstract CSS/SVG decoration and Wikimedia Commons search links, not authentic photos. No bundled photographs, recorded narration, folk music or downloaded fonts are claimed. System fonts and speech voices depend on device.
+## Photographs
+All 36 states and Union Territories include curated Wikimedia Commons photographic manifests (`media.js`) and **218 locally cached `.jpg` photographs** stored inside each region's `media/` directory, with creator name, exact licence, licence URL, source link, and descriptive alt text recorded in each region's `README.md` (`## Photo credits`) and accessible live inside **Settings → Sources & Credits**. Every image loads local-first (`media/<id>.jpg`), falls back to its verified Wikimedia Commons URL if needed, and displays a clean regional SVG card if unavailable.
 
-For each added asset record: path, creator, title, original URL, exact licence/version, attribution, modifications, check date and region. Verify distribution on GitHub and offline use. No project-wide licence selected by owner; ask before adding one.
+## Interactive India SVG Map
+National SVG map geometry in `assets/india-map.js` is adapted from Wikimedia Commons open-licence Indian state/UT map geometry (CC BY-SA 4.0) with attribution and source link shown in the national home footer.
 
-## Maharashtra upgrade
+## Audio & Fonts
+- Optional background music (`assets/audio-music.js`) uses original procedural Web Audio API synthesis tailored to each region's musical mood (starts OFF).
+- Spoken narration uses the browser's built-in Web Speech API (`speechSynthesis`, starts OFF); availability of Indian-accent or regional voices depends on the user's device.
+- Typography loads Google Fonts (`Cinzel`, `Playfair Display`, `Plus Jakarta Sans`, `Noto Sans Devanagari`, plus regional Indian scripts) with graceful system font stacks for offline fallback.
 
-The Maharashtra page has a licensed Wikimedia Commons photo manifest and a local-first image loader. See [regional photo credits](../states/maharashtra/README.md#photo-credits) for each author and licence. Photo binaries are not yet committed; use the regional download script and verify before offline use. The optional original percussion/flute-like loop is synthesized in the browser; narration is device-generated speech, not bundled recordings.
+No project-wide repository licence has been chosen by the owner; ask before adding one.

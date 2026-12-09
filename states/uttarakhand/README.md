@@ -1,55 +1,69 @@
 # Uttarakhand
 
-Himalayan valleys and mountain traditions. This six-slide school showcase uses examples from local communities; practices vary by place and occasion.
+Himalayan valleys and mountain traditions. Interactive five-student cultural storytelling presentation designed for Classes 5–7 auditorium projection.
 
 [Open the presentation](index.html) · [Return to the project](../../README.md)
 
-## 1. Welcome and identity
+## 1. Student 1 — The Beginning of Our Story
 
 - Capital: Dehradun (Gairsain: summer capital)
 - Languages featured or spoken: Hindi, Garhwali, Kumaoni
-- Example greeting: नमस्कार (Namaskar)
-- Visual inspiration: Aipan-inspired lines
-- Palette: #2D5F54, #D7BA6C, #A14B43
+- Greeting: नमस्कार (Namaskar)
+- Visual palette: #2D5F54, #D7BA6C, #A14B43 (Aipan-inspired lines)
 
-## 2. Traditional clothing and festivals
+## 2. Student 2 — The People and Their Traditions
 
 - Women's attire examples: Ghagra and pichora (Kumaon)
 - Men's attire examples: Dhoti, kurta and regional cap
 - Festivals: Harela, Phool Dei, Nanda Devi Raj Jat
 
-## 3. Art, music and dance
+## 3. Student 3 — The Rhythm of Our Culture
 
-- Dance and performance: Chholiya, Jhora
-- Arts and crafts: Aipan art, Ringal bamboo craft
-- Instruments: Dhol, Damau
+- Dance & performance: Chholiya, Jhora
+- Crafts & visual arts: Aipan art, Ringal bamboo craft
+- Music & instruments: Dhol, Damau
 
-## 4. Places and nature
+## 4. Student 4 — A Journey Through Time
 
 - Valley of Flowers — Alpine flower meadows
 - Kedarnath — Himalayan pilgrimage site
 - Nainital — Hill lake town
 
-## 5. Food and local pride
+## 5. Student 5 — Taste, Pride and Future
 
-- Food: Kafuli, Aloo ke gutke, Bal mithai
-- Products: Aipan art
-- Notable contribution: Gaura Devi — Chipko movement leader
+- Signature dishes: Kafuli, Aloo ke gutke, Bal mithai
+- Heritage products: Aipan art
+- Notable contributor: Gaura Devi — Chipko movement leader
 
-## 6. Quiz and credits
+### Optional Audience Reflection Quiz
 
-**Which performance is associated with Uttarakhand?**
+**Which historic non-violent forest conservation movement began in Uttarakhand’s Reni village in nineteen seventy-four when village women hugged trees to stop logging?**
 
-- A. Kuchipudi
-- B. Ponung
-- C. Chholiya
+- A. Chipko Movement
+- B. Narmada Bachao
+- C. Salt Satyagraha
 
-Answer: C. Chholiya
+Answer: A. Chipko Movement
 
-Presenter names are editable locally through the slide controls; do not commit real student names.
+## Language & Student Credits
 
-## Content review
+- Supported languages: English · हिन्दी (Hindi) · गढ़वाली / कुमाऊँनी (Regional).
+- English, Standard Hindi, and Garhwali/Kumaoni-flavoured passages are provided; native speakers of Garhwali, Kumaoni, and Jaunsari should review valley accents.
+- Student presenter names are editable locally in browser `localStorage` via Settings → Student Management and are never committed to the repository.
 
-Status: inherited draft; individual facts, official-language status, pronunciation and local representation require teacher/source review. The artwork is decorative, not documentary photography. Record verified sources and asset licences here or in a linked local sources file. Start with the [National Portal of India](https://www.india.gov.in/explore-india), [Incredible India](https://www.incredibleindia.gov.in/en) and relevant state sources. For image research use [Wikimedia Commons](https://commons.wikimedia.org/); check individual licences.
+## Photo credits
 
-Edit `state.js` to change slides and update this README to match. See [content guidance](../../docs/CONTENT_GUIDE.md).
+| Photo | Creator | Licence |
+|---|---|---|
+| [Alpine wildflower meadows nestled in the Garhwal Himalayas](https://commons.wikimedia.org/wiki/File:Valley%20of%20flowers%20national%20park%2C%20Uttarakhand%2C%20India%2003%20(edit).jpg) | Original: Rohit Sharma Derivative work: UnpetitproleX | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Traditional saffron-and-crimson dotted Pichora and hill ornaments](https://commons.wikimedia.org/wiki/File:MountainWomen.jpg) | Shyamal | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| [Sacred white rice-paste Aipan geometric art on terracotta background](https://commons.wikimedia.org/wiki/File:Aipan%20folk%20art.jpg) | ADITITIWARI 2231119 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Stone Kedarnath shrine set against snow-clad Himalayan peaks](https://commons.wikimedia.org/wiki/File:Kedarnath%20Temple%20in%20Rainy%20season.jpg) | Shivam Kumar 766 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Emerald mountain waters of Nainital Lake in Kumaon](https://commons.wikimedia.org/wiki/File:View%20of%20Nainital%20lake%20from%20Snow%20View%20Point.jpg) | Slyronit | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Roasted khoya Bal Mithai coated in crisp white sugar pearls](https://commons.wikimedia.org/wiki/File:Bal%20mithai.jpg) | vkumar | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+
+## Cultural review & sources
+
+- Facts curated from Uttarakhand Tourism, Official State Portal, and UNESCO Valley of Flowers & Nanda Devi National Parks documentation.
+- [Uttarakhand Tourism](https://uttarakhandtourism.gov.in/)
+- [UNESCO Nanda Devi & Valley of Flowers](https://whc.unesco.org/en/list/335/)

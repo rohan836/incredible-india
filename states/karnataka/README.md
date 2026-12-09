@@ -1,55 +1,69 @@
 # Karnataka
 
-Ancient kingdoms and creative traditions. This six-slide school showcase uses examples from local communities; practices vary by place and occasion.
+Ancient kingdoms and creative traditions. Interactive five-student cultural storytelling presentation designed for Classes 5–7 auditorium projection.
 
 [Open the presentation](index.html) · [Return to the project](../../README.md)
 
-## 1. Welcome and identity
+## 1. Student 1 — The Beginning of Our Story
 
 - Capital: Bengaluru
 - Languages featured or spoken: Kannada
-- Example greeting: ನಮಸ್ಕಾರ (Namaskara)
-- Visual inspiration: Mysore silk and palace arches
-- Palette: #70432F, #F2BE55, #347D70
+- Greeting: ನಮಸ್ಕಾರ (Namaskara)
+- Visual palette: #70432F, #F2BE55, #347D70 (Mysore silk and palace arches)
 
-## 2. Traditional clothing and festivals
+## 2. Student 2 — The People and Their Traditions
 
 - Women's attire examples: Mysore silk saree
 - Men's attire examples: Pancha and Mysore peta
 - Festivals: Mysuru Dasara, Ugadi, Karaga
 
-## 3. Art, music and dance
+## 3. Student 3 — The Rhythm of Our Culture
 
-- Dance and performance: Yakshagana, Dollu Kunitha
-- Arts and crafts: Channapatna toys, Mysore painting
-- Instruments: Chende, Veena
+- Dance & performance: Yakshagana, Dollu Kunitha
+- Crafts & visual arts: Channapatna toys, Mysore painting
+- Music & instruments: Chende, Veena
 
-## 4. Places and nature
+## 4. Student 4 — A Journey Through Time
 
 - Hampi — Vijayanagara ruins
 - Mysuru Palace — Historic royal palace
 - Jog Falls — Spectacular waterfall
 
-## 5. Food and local pride
+## 5. Student 5 — Taste, Pride and Future
 
-- Food: Bisi bele bath, Mysore pak, Ragi mudde
-- Products: Channapatna lacquer toys
-- Notable contribution: Sir M. Visvesvaraya — engineer and statesman
+- Signature dishes: Bisi bele bath, Mysore pak, Ragi mudde
+- Heritage products: Channapatna lacquer toys
+- Notable contributor: Sir M. Visvesvaraya — engineer and statesman
 
-## 6. Quiz and credits
+### Optional Audience Reflection Quiz
 
-**Which food is associated with Karnataka?**
+**Which grand granite city on the banks of the Tungabhadra River was the capital of the Vijayanagara Empire and is a UNESCO World Heritage Site?**
 
-- A. Thukpa
-- B. Bisi bele bath
-- C. Khar
+- A. Hampi
+- B. Nalanda
+- C. Sanchi
 
-Answer: B. Bisi bele bath
+Answer: A. Hampi
 
-Presenter names are editable locally through the slide controls; do not commit real student names.
+## Language & Student Credits
 
-## Content review
+- Supported languages: English · हिन्दी (Hindi) · ಕನ್ನಡ (Kannada).
+- English, Hindi, and Kannada passages are prepared for student presenters. Kannada teachers should review spoken cadence prior to stage presentation.
+- Student presenter names are editable locally in browser `localStorage` via Settings → Student Management and are never committed to the repository.
 
-Status: inherited draft; individual facts, official-language status, pronunciation and local representation require teacher/source review. The artwork is decorative, not documentary photography. Record verified sources and asset licences here or in a linked local sources file. Start with the [National Portal of India](https://www.india.gov.in/explore-india), [Incredible India](https://www.incredibleindia.gov.in/en) and relevant state sources. For image research use [Wikimedia Commons](https://commons.wikimedia.org/); check individual licences.
+## Photo credits
 
-Edit `state.js` to change slides and update this README to match. See [content guidance](../../docs/CONTENT_GUIDE.md).
+| Photo | Creator | Licence |
+|---|---|---|
+| [Tungabhadra river valley and granite monuments of Hampi](https://commons.wikimedia.org/wiki/File:Hampi%2C%20India%2C%20Rocky%20landscape%20of%20Hampi%2C%20Granite%20rocks%20of%20Matanga%20Hill.jpg) | Vyacheslav Argenberg | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [Lustrous handwoven Mysore silk saree with pure zari border](https://commons.wikimedia.org/wiki/File:Mysore%20Silk%20Saree.jpg) | Kiranravikumar | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| [Dramatic traditional Yakshagana theatre performance in ornate headgear](https://commons.wikimedia.org/wiki/File:Yakshaganads.jpg) | The original uploader was Raguks at English Wikipedia. | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| [Grand illuminated domes and arches of Mysore Palace](https://commons.wikimedia.org/wiki/File:Mysore%20Palace%20(1).jpg) | Hari R | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| [Majestic plunge of Jog Falls in the Western Ghats](https://commons.wikimedia.org/wiki/File:Jog%20Falls%2005092016.jpg) | Nikhilb239 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| [Golden Mysore Pak and traditional Karnataka festive delicacies](https://commons.wikimedia.org/wiki/File:Ghee%20Mysore%20Pak.jpg) | Vaidehi Pujary | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+
+## Cultural review & sources
+
+- Facts curated from Karnataka Tourism, Official State Portal, and UNESCO listings for Hampi, Pattadakal, and Western Ghats / Hoysala temples.
+- [Karnataka Tourism](https://www.karnatakatourism.org/)
+- [UNESCO Group of Monuments at Hampi](https://whc.unesco.org/en/list/241/)

@@ -1,44 +1,43 @@
 # Delhi
 
-National capital and layered heritage. This six-slide school showcase uses examples from local communities; practices vary by place and occasion.
+National capital and layered heritage. Interactive five-student cultural storytelling presentation designed for Classes 5–7 auditorium projection.
 
 [Open the presentation](index.html) · [Return to the project](../../README.md)
 
-## 1. Welcome and identity
+## 1. Student 1 — The Beginning of Our Story
 
 - Capital: New Delhi
 - Languages featured or spoken: Hindi, English, Punjabi, Urdu
-- Example greeting: नमस्ते (Namaste)
-- Visual inspiration: Mughal-inspired arches
-- Palette: #5A3B52, #E0B366, #416D75
+- Greeting: नमस्ते (Namaste)
+- Visual palette: #5A3B52, #E0B366, #416D75 (Mughal-inspired arches)
 
-## 2. Traditional clothing and festivals
+## 2. Student 2 — The People and Their Traditions
 
 - Women's attire examples: Saree or salwar kameez
 - Men's attire examples: Kurta-pajama or sherwani
 - Festivals: Diwali, Eid, Republic Day
 
-## 3. Art, music and dance
+## 3. Student 3 — The Rhythm of Our Culture
 
-- Dance and performance: Kathak, Community folk dances
-- Arts and crafts: Zardozi, Paper crafts
-- Instruments: Tabla, Harmonium
+- Dance & performance: Kathak, Community folk dances
+- Crafts & visual arts: Zardozi, Paper crafts
+- Music & instruments: Tabla, Harmonium
 
-## 4. Places and nature
+## 4. Student 4 — A Journey Through Time
 
 - Red Fort — Mughal-era fort
 - Qutub Minar — Historic tower complex
 - India Gate — War memorial
 
-## 5. Food and local pride
+## 5. Student 5 — Taste, Pride and Future
 
-- Food: Chaat, Chole bhature, Paratha
-- Products: Zardozi embroidery
-- Notable contribution: Mirza Ghalib — Urdu and Persian poet associated with Delhi
+- Signature dishes: Chaat, Chole bhature, Paratha
+- Heritage products: Zardozi embroidery
+- Notable contributor: Mirza Ghalib — Urdu and Persian poet associated with Delhi
 
-## 6. Quiz and credits
+### Optional Audience Reflection Quiz
 
-**Which food is associated with Delhi?**
+**Which crispy, tangy Old Delhi street-food tradition—combining spiced chickpeas, yogurt, tamarind chutneys, and crunchy papdi—is iconic across Chandni Chowk?**
 
 - A. Pulihora
 - B. Chaat
@@ -46,10 +45,25 @@ National capital and layered heritage. This six-slide school showcase uses examp
 
 Answer: B. Chaat
 
-Presenter names are editable locally through the slide controls; do not commit real student names.
+## Language & Student Credits
 
-## Content review
+- Supported languages: English · हिन्दी (Hindi) · اردو / ہندوستانی تہذیب (Urdu).
+- English, Hindi, and Urdu (Nastaliq script) reflect Delhi’s official and literary heritage. Urdu and Hindi language teachers should verify pronunciation before live presentation.
+- Student presenter names are editable locally in browser `localStorage` via Settings → Student Management and are never committed to the repository.
 
-Status: inherited draft; individual facts, official-language status, pronunciation and local representation require teacher/source review. The artwork is decorative, not documentary photography. Record verified sources and asset licences here or in a linked local sources file. Start with the [National Portal of India](https://www.india.gov.in/explore-india), [Incredible India](https://www.incredibleindia.gov.in/en) and relevant state sources. For image research use [Wikimedia Commons](https://commons.wikimedia.org/); check individual licences.
+## Photo credits
 
-Edit `state.js` to change slides and update this README to match. See [content guidance](../../docs/CONTENT_GUIDE.md).
+| Photo | Creator | Licence |
+|---|---|---|
+| [Sandstone arch of India Gate illuminated along Kartavya Path in New Delhi](https://commons.wikimedia.org/wiki/File:India%20Gate%201%20(New%20Delhi).jpg) | Subeesh Balan സുഭീഷ് ബാലൻ | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| [Intricate metallic-thread Zardozi embroidery heritage of Old Delhi](https://commons.wikimedia.org/wiki/File:Close%20Shot%20of%20the%20Zardozi%20(Zardouzi)%20Embroidery%20Cushion%20Covers.jpg) | Zarood | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| [Cultural pageantry and performing arts of the national capital](https://commons.wikimedia.org/wiki/File:A%20montage%20of%20annual%20parade%20organized%20in%20New%20Delhi%20on%20the%2077th%20Republic%20Day%202026.jpg) | 8shakti | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [Red sandstone ramparts of the historic Red Fort in Delhi](https://commons.wikimedia.org/wiki/File:20191203%20Naubat%20Khana%2C%20Red%20Fort%2C%20Delhi%200453%206340%20DxO.jpg) | Jakub Hałun | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Fluted sandstone tower of Qutub Minar, UNESCO World Heritage Site](https://commons.wikimedia.org/wiki/File:Qutb%20Minar%20with%20Neem%20Tree.jpg) | Shikhers | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Crisp tangy Old Delhi Chaat and stuffed parathas](https://commons.wikimedia.org/wiki/File:Daulat%20ki%20chaat%2C%20a%20desert%20from%20Old%20Delhi%20or%20Dilli%206%2C%20made%20only%20during%20winter.jpg) | Kanikagupta06 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+
+## Cultural review & sources
+
+- Facts curated from Delhi Tourism, Official NCT Portal, and UNESCO Red Fort, Qutub Minar & Humayun’s Tomb documentation.
+- [Delhi Tourism](https://delhitourism.gov.in/)
+- [UNESCO — Red Fort & Qutub Minar Complex](https://whc.unesco.org/en/list/231/)

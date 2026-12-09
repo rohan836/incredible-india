@@ -1,44 +1,43 @@
 # Sikkim
 
-Himalayan peaks and monasteries. This six-slide school showcase uses examples from local communities; practices vary by place and occasion.
+Himalayan peaks and monasteries. Interactive five-student cultural storytelling presentation designed for Classes 5–7 auditorium projection.
 
 [Open the presentation](index.html) · [Return to the project](../../README.md)
 
-## 1. Welcome and identity
+## 1. Student 1 — The Beginning of Our Story
 
 - Capital: Gangtok
 - Languages featured or spoken: Nepali, Sikkimese (Bhutia), Lepcha, English
-- Example greeting: नमस्ते (Namaste)
-- Visual inspiration: Woven clouds and prayer-flag colors
-- Palette: #3A5970, #D7AF65, #8E3C53
+- Greeting: नमस्ते (Namaste)
+- Visual palette: #3A5970, #D7AF65, #8E3C53 (Woven clouds and prayer-flag colors)
 
-## 2. Traditional clothing and festivals
+## 2. Student 2 — The People and Their Traditions
 
 - Women's attire examples: Bakhu/kho and pangden (Bhutia)
 - Men's attire examples: Kho with traditional belt
 - Festivals: Losar, Pang Lhabsol, Saga Dawa
 
-## 3. Art, music and dance
+## 3. Student 3 — The Rhythm of Our Culture
 
-- Dance and performance: Singhi Chham, Maruni
-- Arts and crafts: Thangka painting, Carpet weaving
-- Instruments: Damphu, Gyaling
+- Dance & performance: Singhi Chham, Maruni
+- Crafts & visual arts: Thangka painting, Carpet weaving
+- Music & instruments: Damphu, Gyaling
 
-## 4. Places and nature
+## 4. Student 4 — A Journey Through Time
 
 - Khangchendzonga National Park — High Himalayan landscape
 - Rumtek Monastery — Buddhist monastery
 - Tsomgo Lake — High-altitude glacial lake
 
-## 5. Food and local pride
+## 5. Student 5 — Taste, Pride and Future
 
-- Food: Momos, Thukpa, Gundruk
-- Products: Handwoven carpets
-- Notable contribution: Bhaichung Bhutia — Indian footballer
+- Signature dishes: Momos, Thukpa, Gundruk
+- Heritage products: Handwoven carpets
+- Notable contributor: Bhaichung Bhutia — Indian footballer
 
-## 6. Quiz and credits
+### Optional Audience Reflection Quiz
 
-**Which of these places is in Sikkim?**
+**Which UNESCO World Heritage Himalayan park in Sikkim protects India’s highest mountain peak, glaciers, and sacred lakes?**
 
 - A. Khangchendzonga National Park
 - B. Tirumala temple
@@ -46,10 +45,24 @@ Himalayan peaks and monasteries. This six-slide school showcase uses examples fr
 
 Answer: A. Khangchendzonga National Park
 
-Presenter names are editable locally through the slide controls; do not commit real student names.
+## Language & Student Credits
 
-## Content review
+- Supported languages: English · हिन्दी (Hindi) · नेपाली / क्षेत्रीय (Nepali).
+- English, Hindi, and Nepali (Sikkim’s widely spoken lingua franca) support classroom reading, honouring Bhutia and Lepcha terms. Teachers should verify pronunciation before stage presentation.
+- Student presenter names are editable locally in browser `localStorage` via Settings → Student Management and are never committed to the repository.
 
-Status: inherited draft; individual facts, official-language status, pronunciation and local representation require teacher/source review. The artwork is decorative, not documentary photography. Record verified sources and asset licences here or in a linked local sources file. Start with the [National Portal of India](https://www.india.gov.in/explore-india), [Incredible India](https://www.incredibleindia.gov.in/en) and relevant state sources. For image research use [Wikimedia Commons](https://commons.wikimedia.org/); check individual licences.
+## Photo credits
 
-Edit `state.js` to change slides and update this README to match. See [content guidance](../../docs/CONTENT_GUIDE.md).
+| Photo | Creator | Licence |
+|---|---|---|
+| [Snow-crowned peaks of Mount Kangchenjunga glowing above Sikkim](https://commons.wikimedia.org/wiki/File:Kangchenjunga%20Sikkim%20India.jpg) | ShivaShankara | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Sacred Himalayan masked Cham dance and monastery prayer horns](https://commons.wikimedia.org/wiki/File:ChamDance.jpg) | JPhilipson | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| [Golden roof and courtyards of historic Rumtek Monastery](https://commons.wikimedia.org/wiki/File:Rumtek%20Monastery%2004.jpg) | Bernard Gagnon | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [High-altitude glacial waters of Tsomgo Lake](https://commons.wikimedia.org/wiki/File:Changu%20(Tsomgo)%20Lake.jpg) | Kuldeepburjbhalaike | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Steamed Himalayan momos served with fiery tomato-chilli chutney](https://commons.wikimedia.org/wiki/File:Steamed%20Momos%20-%20KOLKATA.jpg) | TAPAS KUMAR HALDER | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+
+## Cultural review & sources
+
+- Facts curated from Sikkim Tourism, Official State Portal, and UNESCO Khangchendzonga National Park documentation.
+- [Sikkim Tourism](https://sikkimtourism.gov.in/)
+- [UNESCO — Khangchendzonga National Park](https://whc.unesco.org/en/list/1513/)

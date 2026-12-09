@@ -1,55 +1,68 @@
 # Telangana
 
-Deccan heritage and floral festivals. This six-slide school showcase uses examples from local communities; practices vary by place and occasion.
+Deccan heritage and floral festivals. Interactive five-student cultural storytelling presentation designed for Classes 5–7 auditorium projection.
 
 [Open the presentation](index.html) · [Return to the project](../../README.md)
 
-## 1. Welcome and identity
+## 1. Student 1 — The Beginning of Our Story
 
 - Capital: Hyderabad
 - Languages featured or spoken: Telugu, Urdu
-- Example greeting: నమస్కారం (Namaskaram)
-- Visual inspiration: Pochampally ikat diamonds
-- Palette: #5B386C, #E4B656, #C35E6E
+- Greeting: నమస్కారం (Namaskaram)
+- Visual palette: #5B386C, #E4B656, #C35E6E (Pochampally ikat diamonds)
 
-## 2. Traditional clothing and festivals
+## 2. Student 2 — The People and Their Traditions
 
 - Women's attire examples: Pochampally or Gadwal saree
 - Men's attire examples: Dhoti and kurta
 - Festivals: Bathukamma, Bonalu, Ugadi
 
-## 3. Art, music and dance
+## 3. Student 3 — The Rhythm of Our Culture
 
-- Dance and performance: Perini Shivatandavam, Lambadi dance
-- Arts and crafts: Pochampally ikat, Cheriyal scrolls
-- Instruments: Dappu, Nadaswaram
+- Dance & performance: Perini Shivatandavam, Lambadi dance
+- Crafts & visual arts: Pochampally ikat, Cheriyal scrolls
+- Music & instruments: Dappu, Nadaswaram
 
-## 4. Places and nature
+## 4. Student 4 — A Journey Through Time
 
 - Charminar — Historic Hyderabad monument
 - Ramappa Temple — Kakatiya-era stone temple
 - Golconda Fort — Historic hill fort
 
-## 5. Food and local pride
+## 5. Student 5 — Taste, Pride and Future
 
-- Food: Hyderabadi biryani, Sarva pindi, Sakinalu
-- Products: Pochampally ikat
-- Notable contribution: P. V. Narasimha Rao — former Prime Minister
+- Signature dishes: Hyderabadi biryani, Sarva pindi, Sakinalu
+- Heritage products: Pochampally ikat
+- Notable contributor: P. V. Narasimha Rao — former Prime Minister
 
-## 6. Quiz and credits
+### Optional Audience Reflection Quiz
 
-**Which performance is associated with Telangana?**
+**Which UNESCO-listed thirteenth-century temple in Telangana’s Palampet village is famous for lightweight porous "floating bricks" used in its roof?**
 
-- A. Ponung
-- B. Bihu
-- C. Perini Shivatandavam
+- A. Ramappa Temple
+- B. Meenakshi Temple
+- C. Brihadisvara Temple
 
-Answer: C. Perini Shivatandavam
+Answer: A. Ramappa Temple
 
-Presenter names are editable locally through the slide controls; do not commit real student names.
+## Language & Student Credits
 
-## Content review
+- Supported languages: English · हिन्दी (Hindi) · తెలుగు (Telugu).
+- English, Hindi, and Telugu passages are provided; Telangana also celebrates Deccani Urdu and Lambadi/Banjara traditions. Local teachers should verify pronunciation.
+- Student presenter names are editable locally in browser `localStorage` via Settings → Student Management and are never committed to the repository.
 
-Status: inherited draft; individual facts, official-language status, pronunciation and local representation require teacher/source review. The artwork is decorative, not documentary photography. Record verified sources and asset licences here or in a linked local sources file. Start with the [National Portal of India](https://www.india.gov.in/explore-india), [Incredible India](https://www.incredibleindia.gov.in/en) and relevant state sources. For image research use [Wikimedia Commons](https://commons.wikimedia.org/); check individual licences.
+## Photo credits
 
-Edit `state.js` to change slides and update this README to match. See [content guidance](../../docs/CONTENT_GUIDE.md).
+| Photo | Creator | Licence |
+|---|---|---|
+| [Granite citadel and acoustics pavilions of Golconda Fort](https://commons.wikimedia.org/wiki/File:Golconda%20Fort%20005.jpg) | Bernard Gagnon | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| [Geometric Pochampally Ikat silk-and-cotton weave from Telangana](https://commons.wikimedia.org/wiki/File:Pochampalli%20Ikat%20saree.jpg) | Ramkumar Kalyani | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Concentric floral Bathukamma stacks celebrating nature and community](https://commons.wikimedia.org/wiki/File:%E0%B0%AC%E0%B0%A4%E0%B1%81%E0%B0%95%E0%B0%AE%E0%B1%8D%E0%B0%AE.jpg) | VishwakEIMP | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [Four iconic minarets and arches of Charminar in Hyderabad](https://commons.wikimedia.org/wiki/File:Charminar%20Hyderabad%201.jpg) | DidierTais | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| [Fragrant layered Hyderabadi Biryani slow-cooked with saffron and spices](https://commons.wikimedia.org/wiki/File:Chicken%20Hyderabadi%20Biryani.JPG) | Dheerajk88 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+
+## Cultural review & sources
+
+- Facts curated from Telangana Tourism, Official State Portal, and UNESCO documentation for the Kakatiya Rudreshwara (Ramappa) Temple.
+- [Telangana Tourism](https://tourism.telangana.gov.in/)
+- [UNESCO Ramappa Temple](https://whc.unesco.org/en/list/1570/)

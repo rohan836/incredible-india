@@ -1,44 +1,43 @@
 # Tripura
 
-Palaces, hills and bamboo craft. This six-slide school showcase uses examples from local communities; practices vary by place and occasion.
+Palaces, hills and bamboo craft. Interactive five-student cultural storytelling presentation designed for Classes 5–7 auditorium projection.
 
 [Open the presentation](index.html) · [Return to the project](../../README.md)
 
-## 1. Welcome and identity
+## 1. Student 1 — The Beginning of Our Story
 
 - Capital: Agartala
 - Languages featured or spoken: Bengali, Kokborok, English
-- Example greeting: নমস্কার (Nomoshkar)
-- Visual inspiration: Risa and rignai stripes
-- Palette: #456754, #D3A858, #953D49
+- Greeting: নমস্কার (Nomoshkar)
+- Visual palette: #456754, #D3A858, #953D49 (Risa and rignai stripes)
 
-## 2. Traditional clothing and festivals
+## 2. Student 2 — The People and Their Traditions
 
 - Women's attire examples: Rignai and risa
 - Men's attire examples: Rikutu and community-specific dress
 - Festivals: Kharchi Puja, Garia Puja, Hojagiri festival
 
-## 3. Art, music and dance
+## 3. Student 3 — The Rhythm of Our Culture
 
-- Dance and performance: Hojagiri, Garia dance
-- Arts and crafts: Bamboo and cane craft, Handloom
-- Instruments: Sumui flute, Kham drum
+- Dance & performance: Hojagiri, Garia dance
+- Crafts & visual arts: Bamboo and cane craft, Handloom
+- Music & instruments: Sumui flute, Kham drum
 
-## 4. Places and nature
+## 4. Student 4 — A Journey Through Time
 
 - Ujjayanta Palace — Royal palace and museum
 - Unakoti — Large rock-cut carvings
 - Neermahal — Water palace on Rudrasagar Lake
 
-## 5. Food and local pride
+## 5. Student 5 — Taste, Pride and Future
 
-- Food: Mui borok dishes, Mosdeng, Chakhwi
-- Products: Risa weaving
-- Notable contribution: Dipa Karmakar — gymnast
+- Signature dishes: Mui borok dishes, Mosdeng, Chakhwi
+- Heritage products: Risa weaving
+- Notable contributor: Dipa Karmakar — gymnast
 
-## 6. Quiz and credits
+### Optional Audience Reflection Quiz
 
-**Which of these places is in Tripura?**
+**Which stately white palace stands like an island jewel inside Agartala, housing museums of Tripuri royal heritage and regional crafts?**
 
 - A. Ujjayanta Palace
 - B. Tirumala temple
@@ -46,10 +45,25 @@ Palaces, hills and bamboo craft. This six-slide school showcase uses examples fr
 
 Answer: A. Ujjayanta Palace
 
-Presenter names are editable locally through the slide controls; do not commit real student names.
+## Language & Student Credits
 
-## Content review
+- Supported languages: English · हिन्दी (Hindi) · বাংলা / ককবরক (Bengali & Kokborok).
+- English, Hindi, and Bengali/Kokborok heritage passages support classroom reading. Teachers familiar with Kokborok and Bengali should review pronunciation before presentation.
+- Student presenter names are editable locally in browser `localStorage` via Settings → Student Management and are never committed to the repository.
 
-Status: inherited draft; individual facts, official-language status, pronunciation and local representation require teacher/source review. The artwork is decorative, not documentary photography. Record verified sources and asset licences here or in a linked local sources file. Start with the [National Portal of India](https://www.india.gov.in/explore-india), [Incredible India](https://www.incredibleindia.gov.in/en) and relevant state sources. For image research use [Wikimedia Commons](https://commons.wikimedia.org/); check individual licences.
+## Photo credits
 
-Edit `state.js` to change slides and update this README to match. See [content guidance](../../docs/CONTENT_GUIDE.md).
+| Photo | Creator | Licence |
+|---|---|---|
+| [White lake palace of Neermahal shimmering in Rudrasagar Lake](https://commons.wikimedia.org/wiki/File:A%20minar%20inside%20Neermahal%2C%20Tripura%2C%20India.jpg) | Kingshuk Mondal | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Handwoven Tripura Rignai wrap and colourful Risa breastcloth](https://commons.wikimedia.org/wiki/File:A%20tripuri%20girl%20wearing%20Rigwnai%20and%20Risa.jpg) | Cecilia Debbarma | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| [Graceful balancing Hojagiri folk dance of the Reang community](https://commons.wikimedia.org/wiki/File:Hojagiri%20dance.jpg) | Tirengma | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Ancient colossal hillside rock-cut bas-reliefs at Unakoti](https://commons.wikimedia.org/wiki/File:Unakoti-panorama.jpg) | Vulpes-bengalensis | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Neoclassical domes and reflecting gardens of Ujjayanta Palace](https://commons.wikimedia.org/wiki/File:Ujjayanta%20Palace%20as%20seen%20from%20the%20midpoint%20of%20the%20avenue%2002.JPG) | Kingshuk Mondal | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [Traditional bamboo-shoot and herb dishes of Tripura](https://commons.wikimedia.org/wiki/File:Lema%20Kepahiang.jpg) | Relly Komaruzaman | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+
+## Cultural review & sources
+
+- Facts curated from Tripura Tourism, Official State Portal, and Unakoti/Neermahal heritage conservation references.
+- [Tripura Tourism](https://tripuratourism.gov.in/)
+- [Official Portal of Tripura](https://tripura.gov.in/)

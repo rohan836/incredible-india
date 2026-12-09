@@ -1,44 +1,43 @@
 # Assam
 
-Tea gardens and the Brahmaputra. This six-slide school showcase uses examples from local communities; practices vary by place and occasion.
+Tea gardens and the Brahmaputra. Interactive five-student cultural storytelling presentation designed for Classes 5–7 auditorium projection.
 
 [Open the presentation](index.html) · [Return to the project](../../README.md)
 
-## 1. Welcome and identity
+## 1. Student 1 — The Beginning of Our Story
 
 - Capital: Dispur
 - Languages featured or spoken: Assamese, Bengali, Bodo
-- Example greeting: নমস্কাৰ (Nomoskar)
-- Visual inspiration: Gamosa woven diamonds
-- Palette: #285B43, #D6AF58, #9B3040
+- Greeting: নমস্কাৰ (Nomoskar)
+- Visual palette: #285B43, #D6AF58, #9B3040 (Gamosa woven diamonds)
 
-## 2. Traditional clothing and festivals
+## 2. Student 2 — The People and Their Traditions
 
 - Women's attire examples: Mekhela chador
 - Men's attire examples: Dhoti, kurta and gamosa
 - Festivals: Bohag Bihu, Magh Bihu, Kati Bihu
 
-## 3. Art, music and dance
+## 3. Student 3 — The Rhythm of Our Culture
 
-- Dance and performance: Bihu, Sattriya
-- Arts and crafts: Muga silk, Bamboo crafts
-- Instruments: Dhol, Pepa
+- Dance & performance: Bihu, Sattriya
+- Crafts & visual arts: Muga silk, Bamboo crafts
+- Music & instruments: Dhol, Pepa
 
-## 4. Places and nature
+## 4. Student 4 — A Journey Through Time
 
 - Kaziranga National Park — One-horned rhinoceros habitat
 - Majuli — River island and satras
 - Kamakhya Temple — Historic hill temple
 
-## 5. Food and local pride
+## 5. Student 5 — Taste, Pride and Future
 
-- Food: Khar, Masor tenga, Pitha
-- Products: Muga silk and tea
-- Notable contribution: Bhupen Hazarika — singer and composer
+- Signature dishes: Khar, Masor tenga, Pitha
+- Heritage products: Muga silk and tea
+- Notable contributor: Bhupen Hazarika — singer and composer
 
-## 6. Quiz and credits
+### Optional Audience Reflection Quiz
 
-**Which performance is associated with Assam?**
+**Which spring dance of Assam bursts with rhythmic Dhol drums and buffalo-horn Pepa melodies during Bohag Bihu?**
 
 - A. Kuchipudi
 - B. Jat-Jatin
@@ -46,10 +45,26 @@ Tea gardens and the Brahmaputra. This six-slide school showcase uses examples fr
 
 Answer: C. Bihu
 
-Presenter names are editable locally through the slide controls; do not commit real student names.
+## Language & Student Credits
 
-## Content review
+- Supported languages: English · हिन्दी (Hindi) · অসমীয়া (Assamese).
+- English, Hindi, and Assamese scripts support classroom presentation. Assamese teachers should review pronunciation before stage delivery.
+- Student presenter names are editable locally in browser `localStorage` via Settings → Student Management and are never committed to the repository.
 
-Status: inherited draft; individual facts, official-language status, pronunciation and local representation require teacher/source review. The artwork is decorative, not documentary photography. Record verified sources and asset licences here or in a linked local sources file. Start with the [National Portal of India](https://www.india.gov.in/explore-india), [Incredible India](https://www.incredibleindia.gov.in/en) and relevant state sources. For image research use [Wikimedia Commons](https://commons.wikimedia.org/); check individual licences.
+## Photo credits
 
-Edit `state.js` to change slides and update this README to match. See [content guidance](../../docs/CONTENT_GUIDE.md).
+| Photo | Creator | Licence |
+|---|---|---|
+| [Tea gardens and river plains of Assam](https://commons.wikimedia.org/wiki/File:Tea%20garden%20of%20Assam.jpg) | Vikramjit Kakati | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Traditional Assamese Mekhela Chador woven attire](https://commons.wikimedia.org/wiki/File:Mekhela%20Chador%20with%20Kaziranga%20Paari.jpg) | Deepraj | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) |
+| [Joyful Bihu dance performance with traditional drums](https://commons.wikimedia.org/wiki/File:Bihu-Dance-assam.jpg) | Musta firoj ahmed | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Traditional red-and-white woven Assamese Gamosa](https://commons.wikimedia.org/wiki/File:Gamosa.jpg) | Priyankoo at en.wikipedia | [Public domain](https://commons.wikimedia.org/) |
+| [One-horned rhinoceros in the grasslands of Kaziranga](https://commons.wikimedia.org/wiki/File:Indian%20rhinoceros%20in%20Kaziranga%20National%20Park%20March%202025%20by%20Tisha%20Mukherjee%2006.jpg) | Tisha Mukherjee | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Serene wetlands and satras of Majuli river island](https://commons.wikimedia.org/wiki/File:Handmade%20mask%20from%20Majuli(world%E2%80%99s%20largest%20river%20island)%2CAssam%2CIndia.jpg) | Shayankbaruah | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| [Golden Assam tea and traditional regional delicacies](https://commons.wikimedia.org/wiki/File:Assamese%20Pitha%20and%20other%20sweets.jpg) | JyotiPN | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+
+## Cultural review & sources
+
+- Facts curated from Assam Tourism, Official State Portal, and UNESCO Kaziranga & Moidams documentation.
+- [Assam Tourism](https://tourism.assam.gov.in/)
+- [UNESCO — Kaziranga National Park](https://whc.unesco.org/en/list/337/)

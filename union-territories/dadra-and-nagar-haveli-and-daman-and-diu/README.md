@@ -1,44 +1,43 @@
 # Dadra and Nagar Haveli and Daman and Diu
 
-Coastal forts and forest communities. This six-slide school showcase uses examples from local communities; practices vary by place and occasion.
+Coastal forts and forest communities. Interactive five-student cultural storytelling presentation designed for Classes 5–7 auditorium projection.
 
 [Open the presentation](index.html) · [Return to the project](../../README.md)
 
-## 1. Welcome and identity
+## 1. Student 1 — The Beginning of Our Story
 
 - Capital: Daman
 - Languages featured or spoken: Gujarati, Hindi, Marathi, Konkani
-- Example greeting: નમસ્કાર (Namaskar)
-- Visual inspiration: Warli-inspired geometry and waves
-- Palette: #267A78, #E7BB62, #8E4355
+- Greeting: નમસ્કાર (Namaskar)
+- Visual palette: #267A78, #E7BB62, #8E4355 (Warli-inspired geometry and waves)
 
-## 2. Traditional clothing and festivals
+## 2. Student 2 — The People and Their Traditions
 
 - Women's attire examples: Regional saree and tribal dress
 - Men's attire examples: Dhoti and regional dress
 - Festivals: Nariyal Purnima, Diwali, Tarpa celebrations
 
-## 3. Art, music and dance
+## 3. Student 3 — The Rhythm of Our Culture
 
-- Dance and performance: Tarpa dance
-- Arts and crafts: Bamboo crafts, Warli-inspired art
-- Instruments: Tarpa wind instrument
+- Dance & performance: Tarpa dance
+- Crafts & visual arts: Bamboo crafts, Warli-inspired art
+- Music & instruments: Tarpa wind instrument
 
-## 4. Places and nature
+## 4. Student 4 — A Journey Through Time
 
 - Diu Fort — Coastal fort
 - Jampore Beach — Daman coastline
 - Vanganga Lake Garden — Silvassa garden
 
-## 5. Food and local pride
+## 5. Student 5 — Taste, Pride and Future
 
-- Food: Seafood curry, Thepla, Rice dishes
-- Products: Bamboo craft
-- Notable contribution: Local artisans — keep regional craft traditions alive
+- Signature dishes: Seafood curry, Thepla, Rice dishes
+- Heritage products: Bamboo craft
+- Notable contributor: Local artisans — keep regional craft traditions alive
 
-## 6. Quiz and credits
+### Optional Audience Reflection Quiz
 
-**Which of these places is in Dadra and Nagar Haveli and Daman and Diu?**
+**Which historic sixteenth-century sea-facing stone fortress stands dramatically along the Arabian Sea tip of Diu island?**
 
 - A. Diu Fort
 - B. Tirumala temple
@@ -46,10 +45,24 @@ Coastal forts and forest communities. This six-slide school showcase uses exampl
 
 Answer: A. Diu Fort
 
-Presenter names are editable locally through the slide controls; do not commit real student names.
+## Language & Student Credits
 
-## Content review
+- Supported languages: English · हिन्दी (Hindi) · ગુજરાતી (Gujarati).
+- English, Hindi, and Gujarati passages support classroom reading, reflecting the Union Territory’s multilingual coastal and forest traditions.
+- Student presenter names are editable locally in browser `localStorage` via Settings → Student Management and are never committed to the repository.
 
-Status: inherited draft; individual facts, official-language status, pronunciation and local representation require teacher/source review. The artwork is decorative, not documentary photography. Record verified sources and asset licences here or in a linked local sources file. Start with the [National Portal of India](https://www.india.gov.in/explore-india), [Incredible India](https://www.incredibleindia.gov.in/en) and relevant state sources. For image research use [Wikimedia Commons](https://commons.wikimedia.org/); check individual licences.
+## Photo credits
 
-Edit `state.js` to change slides and update this README to match. See [content guidance](../../docs/CONTENT_GUIDE.md).
+| Photo | Creator | Licence |
+|---|---|---|
+| [Arabian Sea coastline and palm groves of Daman and Diu](https://commons.wikimedia.org/wiki/File:Nagoa%20Beach%202%20DIU.jpg) | Sudhakar Kumawat | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Warli folk traditions and Tarpa harvest dance heritage](https://commons.wikimedia.org/wiki/File:Warli%20painting.jpg) | Omrmankar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Seaside stone bastions and lighthouse of historic Diu Fort](https://commons.wikimedia.org/wiki/File:Diu%20fort%20Diu%20india.jpg) | Sumit sharma | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| [Lush green gardens and islands of Vanganga Lake near Silvassa](https://commons.wikimedia.org/wiki/File:Vanganga%20Garden%2C%20Silvassa%20(32345632184).jpg) | Ashish Gupta from Noida, India | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| [Coastal seafood curries alongside crisp spiced Thepla flatbreads](https://commons.wikimedia.org/wiki/File:Thepla%202.jpg) | Yakshitha | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+
+## Cultural review & sources
+
+- Facts curated from Administration of DNHDD Tourism Portal and coastal fort heritage references.
+- [Daman & Diu / DNH Tourism](https://tourism.dnh.gov.in/)
+- [Administration of DNH & DD](https://ddd.gov.in/)

@@ -1,55 +1,68 @@
 # Goa
 
-Coastal heritage and ocean rhythms. This six-slide school showcase uses examples from local communities; practices vary by place and occasion.
+Coastal heritage and ocean rhythms. Interactive five-student cultural storytelling presentation designed for Classes 5–7 auditorium projection.
 
 [Open the presentation](index.html) · [Return to the project](../../README.md)
 
-## 1. Welcome and identity
+## 1. Student 1 — The Beginning of Our Story
 
 - Capital: Panaji
 - Languages featured or spoken: Konkani, Marathi
-- Example greeting: नमस्कार (Namaskar)
-- Visual inspiration: Wave and shell border
-- Palette: #176D78, #F2C66E, #C34E56
+- Greeting: नमस्कार (Namaskar)
+- Visual palette: #176D78, #F2C66E, #C34E56 (Wave and shell border)
 
-## 2. Traditional clothing and festivals
+## 2. Student 2 — The People and Their Traditions
 
 - Women's attire examples: Kunbi saree
 - Men's attire examples: Traditional dhoti or festive shirt
 - Festivals: Carnival, Shigmo, São João
 
-## 3. Art, music and dance
+## 3. Student 3 — The Rhythm of Our Culture
 
-- Dance and performance: Fugdi, Dekhni
-- Arts and crafts: Coconut-shell craft, Azulejo-inspired tiles
-- Instruments: Ghumot
+- Dance & performance: Fugdi, Dekhni
+- Crafts & visual arts: Coconut-shell craft, Azulejo-inspired tiles
+- Music & instruments: Ghumot
 
-## 4. Places and nature
+## 4. Student 4 — A Journey Through Time
 
 - Basilica of Bom Jesus — Historic church in Old Goa
 - Fort Aguada — Coastal fort
 - Dudhsagar Falls — Waterfall in the Western Ghats
 
-## 5. Food and local pride
+## 5. Student 5 — Taste, Pride and Future
 
-- Food: Fish curry rice, Bebinca, Xacuti
-- Products: Cashew products and tiles
-- Notable contribution: Mario Miranda — cartoonist and illustrator
+- Signature dishes: Fish curry rice, Bebinca, Xacuti
+- Heritage products: Cashew products and tiles
+- Notable contributor: Mario Miranda — cartoonist and illustrator
 
-## 6. Quiz and credits
+### Optional Audience Reflection Quiz
 
-**Which performance is associated with Goa?**
+**Which joyful circle folk dance of Goa is performed by women clapping in fast, circular rhythm during festivals like Ganeshotsav and Shigmo?**
 
-- A. Kuchipudi
-- B. Ponung
-- C. Fugdi
+- A. Fugdi
+- B. Bhangra
+- C. Bihu
 
-Answer: C. Fugdi
+Answer: A. Fugdi
 
-Presenter names are editable locally through the slide controls; do not commit real student names.
+## Language & Student Credits
 
-## Content review
+- Supported languages: English · हिन्दी (Hindi) · कोंकणी (Konkani).
+- English, Hindi, and Konkani (Devanagari script) texts are included. Local Konkani speakers or teachers should review spoken cadence before stage performance.
+- Student presenter names are editable locally in browser `localStorage` via Settings → Student Management and are never committed to the repository.
 
-Status: inherited draft; individual facts, official-language status, pronunciation and local representation require teacher/source review. The artwork is decorative, not documentary photography. Record verified sources and asset licences here or in a linked local sources file. Start with the [National Portal of India](https://www.india.gov.in/explore-india), [Incredible India](https://www.incredibleindia.gov.in/en) and relevant state sources. For image research use [Wikimedia Commons](https://commons.wikimedia.org/); check individual licences.
+## Photo credits
 
-Edit `state.js` to change slides and update this README to match. See [content guidance](../../docs/CONTENT_GUIDE.md).
+| Photo | Creator | Licence |
+|---|---|---|
+| [Palm-fringed coastline and estuary of Goa](https://commons.wikimedia.org/wiki/File:BeachFun.jpg) | Sam 8393 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Women performing rhythmic Fugdi folk dance in Goa](https://commons.wikimedia.org/wiki/File:'Fugdi%20Dance'%3B%20Two%20girls%20doing%20the%20Fugdi%20dance%20at%20Goa%2C%20India.jpg) | BroGaurav | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Historic laterite facade of the Basilica of Bom Jesus in Old Goa](https://commons.wikimedia.org/wiki/File:Side%20Elevation%20of%20Basilica%20of%20Bom%20Jesus.jpg) | iMahesh | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Four-tiered white cascade of Dudhsagar Falls in the Western Ghats](https://commons.wikimedia.org/wiki/File:Dudhsagar%20falls%20Entry%20gate%20Goa.jpg) | Photos Worldwide | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| [Traditional multi-layered Goan Bebinca sweet](https://commons.wikimedia.org/wiki/File:Home%20Made%20Bebinca%20from%20Goa%20India.jpg) | Josephdesouza | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+
+## Cultural review & sources
+
+- Facts curated from Goa Tourism, Official Government Portal, and UNESCO Churches and Convents of Goa documentation.
+- [Goa Tourism](https://goatourism.gov.in/)
+- [UNESCO Old Goa Heritage](https://whc.unesco.org/en/list/234/)
