@@ -50,8 +50,8 @@ Validate with `node scripts/validate.mjs` (Node 20+, no install needed).
 - [Puducherry](union-territories/puducherry/README.md) · [Presentation](union-territories/puducherry/index.html)
 
 ## Project files
-- [AGENTS.md](AGENTS.md) — shared rules; Claude Code, Gemini CLI and Copilot adapters included.
-- [Project specification](docs/PROJECT_SPEC.md), [architecture](docs/ARCHITECTURE.md), [content guide](docs/CONTENT_GUIDE.md), [testing](docs/TESTING.md), [roadmap](docs/ROADMAP.md), [agent setup](docs/AGENT_GUIDE.md) and [asset credits](docs/ASSET_CREDITS.md).
+- [AGENTS.md](AGENTS.md) — the single coding-agent instruction file for the entire repository. Ask any agent to read it before editing if it is not loaded automatically.
+- [Project specification](docs/PROJECT_SPEC.md), [architecture](docs/ARCHITECTURE.md), [content guide](docs/CONTENT_GUIDE.md), [testing](docs/TESTING.md), [roadmap](docs/ROADMAP.md) and [asset credits](docs/ASSET_CREDITS.md).
 - assets/ — shared CSS, JS, navigation catalog.
 - scripts/validate.mjs — dependency-free checks.
 
