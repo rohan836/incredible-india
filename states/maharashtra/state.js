@@ -1,4 +1,4 @@
-// Inherited cultural draft. Review facts and language choices before the event.
+// Maharashtra regional data; translations and detailed slide text in slides.js.
 const DATA=[
   {
     "name": "Maharashtra",
@@ -38,15 +38,19 @@ const DATA=[
     "places": [
       [
         "Raigad Fort",
-        "Maratha capital fort"
+        "Former capital of Chhatrapati Shivaji Maharaj's kingdom in the Sahyadri hills."
       ],
       [
-        "Ajanta and Ellora",
-        "Rock-cut heritage caves"
+        "Ajanta Caves",
+        "UNESCO World Heritage Site, known for Buddhist paintings and rock-cut caves."
+      ],
+      [
+        "Ellora Caves",
+        "UNESCO World Heritage Site, including the rock-cut Kailasa temple."
       ],
       [
         "Gateway of India",
-        "Mumbai waterfront monument"
+        "Monument on the Mumbai waterfront."
       ]
     ],
     "food": [
